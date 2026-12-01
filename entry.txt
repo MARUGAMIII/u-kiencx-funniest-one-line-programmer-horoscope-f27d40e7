@@ -1,0 +1,1 @@
+The stars say the bug you are chasing was written by you six months ago, and past you left no comment, no test, and no regrets.
